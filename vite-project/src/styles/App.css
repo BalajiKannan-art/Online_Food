@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #ffe6f0 0%, #e6fff2 60%);
+  background-attachment: fixed;
+  min-height: 100vh;
+  color: #213547;
+}
+
+.app-content{max-width:1100px;margin:0 auto;padding:5rem 1rem 4rem}
+
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.96), rgba(255,255,255,0.9));border-radius:12px;padding:1.4rem;box-shadow:0 10px 30px rgba(2,6,23,0.08);border:1px solid rgba(0,0,0,0.04)}
+
+a.btn{display:inline-block;padding:8px 12px;background:#ff7e5f;color:#fff;border-radius:8px;text-decoration:none}
+

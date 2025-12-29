@@ -1,0 +1,25 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+th {
+  background: #e5e7eb;
+}
+
+.btn {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  background: #16a34a;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+}
